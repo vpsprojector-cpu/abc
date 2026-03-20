@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPS Computer Shop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+header {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    max-height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+footer {
+    background: #ff512f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.whatsapp a {
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>VPS Computer Shop</h1>
+    <p>All Computer Parts Available | Begusarai</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>हमारे यहाँ सभी प्रकार के कंप्यूटर पार्ट्स मिलते हैं।</p>
+    </div>
+
+    <h2 style="text-align:center;">Our Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7" alt="">
+            <h3>RAM</h3>
+            <p>High Speed RAM Available</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704" alt="">
+            <h3>Hard Disk</h3>
+            <p>1TB / 2TB HDD</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd" alt="">
+            <h3>Processor</h3>
+            <p>Intel & AMD CPUs</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9" alt="">
+            <h3>Accessories</h3>
+            <p>Keyboard, Mouse & More</p>
+        </div>
+
+    </div>
+
+    <div class="card">
+        <h2>Contact Us</h2>
+        <p><b>Shop:</b> VPS Computer Shop</p>
+        <p><b>Address:</b> Begusarai, Bihar</p>
+        <p><b>Mobile:</b> 9XXXXXXXXX</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 VPS Computer Shop</p>
+</footer>
+
+<!-- WhatsApp Button -->
+<div class="whatsapp">
+    <a href="https://wa.me/91XXXXXXXXXX">Chat on WhatsApp</a>
+</div>
+
+</body>
+</html>
